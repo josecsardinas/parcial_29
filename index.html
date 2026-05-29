@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INSCRIPCION</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="contenedor">
+
+    <h1> formulario de inscripción a un curso</h1>
+
+
+    <div class="campo">
+      <label for="nombre">NOMBRE Y APELLLIDO:</label>
+      <input type="text" id="nombre" placeholder="ingrese solo letras">
+      <span class="error" id="error-nombre"></span>
+
+    
+    </div>
+
+    <div class="campo">
+      <label for="dni">DNI: </label>
+      <input type="text" id="dni" placeholder="ingrese solo numeros">
+
+      <span class="error" id="error-dni"></span>
+    </div>
+
+
+    <div class="campo">
+      <label for="fecha">FECHA DE NACIMIENTO: </label>
+
+      <input type="date" id="fecha">
+      <span class="error" id="error-fecha"></span>
+
+    </div>
+
+
+
+    <div id="mensaje-dat-valid" class="mensaje-dat-valid"></div>
+
+
+
+    <div class="botones">
+      <button onclick="mandarForm()">Enviar </button>
+      <button onclick="hacerPregS()">Preguntas </button>
+    </div>
+
+
+    <div id="respuestas"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
